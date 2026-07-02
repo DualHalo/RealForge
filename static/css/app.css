@@ -1,0 +1,29 @@
+:root {
+  color-scheme: dark;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #090909;
+  color: #f5f5f5;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; background: radial-gradient(circle at top, #1a1a1a, #080808 42%); }
+.shell { width: min(980px, calc(100% - 32px)); margin: 56px auto; }
+.hero { text-align: center; margin-bottom: 28px; }
+.eyebrow { color: #aaa; letter-spacing: .18em; text-transform: uppercase; font-size: 12px; }
+h1 { font-size: clamp(48px, 8vw, 92px); margin: 0; letter-spacing: -0.08em; }
+.model { color: #888; margin-top: 12px; }
+.panel { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.1); border-radius: 28px; padding: 24px; box-shadow: 0 24px 80px rgba(0,0,0,.35); }
+label { display:block; margin: 0 0 8px; color: #cfcfcf; font-size: 14px; }
+textarea, select { width: 100%; border: 1px solid rgba(255,255,255,.12); background: rgba(0,0,0,.35); color: #fff; border-radius: 18px; padding: 14px 16px; font: inherit; outline: none; }
+textarea:focus, select:focus { border-color: rgba(255,255,255,.34); }
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 16px; }
+button { margin-top: 18px; width: 100%; border: 0; border-radius: 999px; padding: 16px 20px; font: inherit; font-weight: 700; cursor: pointer; background: #fff; color: #111; }
+button:hover { transform: translateY(-1px); }
+.error { background: #3b1111; border: 1px solid #813333; padding: 14px 16px; border-radius: 18px; margin-bottom: 18px; color: #ffd4d4; }
+.gallery { margin-top: 34px; }
+h2 { font-size: 22px; letter-spacing: -0.03em; }
+.images { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 14px; }
+.images a { display: block; border-radius: 20px; overflow: hidden; background: rgba(255,255,255,.05); aspect-ratio: 1; }
+.images img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.empty { color: #888; }
+@media (max-width: 720px) { .grid { grid-template-columns: 1fr; } .shell { margin-top: 32px; } }

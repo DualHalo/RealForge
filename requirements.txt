@@ -1,0 +1,12 @@
+flask==3.0.3
+python-dotenv==1.0.1
+pillow==10.4.0
+huggingface_hub==0.24.6
+accelerate==0.33.0
+transformers==4.44.2
+diffusers==0.30.3
+protobuf==5.27.3
+sentencepiece==0.2.0
+safetensors==0.4.4
+# Install the correct torch build for your machine from https://pytorch.org/get-started/locally/
+# The setup script installs the CUDA 12.1 build by default for NVIDIA GPUs.
